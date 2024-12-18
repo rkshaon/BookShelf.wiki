@@ -49,4 +49,13 @@ Execute the command below:
 python manage.py runserver
 ```
 
+### Populate Datas
+Before start using you need to populate some data. Open the `Django Shell` and execute the commands below:
+```
+python manage.py shell
+
+from configure_api.models import Timezone
+Timezone.populate_timezones()
+
+```
 
