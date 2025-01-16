@@ -1,4 +1,5 @@
-# Setup
+The requirements, and setup steps are defined here.
+
 ## Prerequisite
 - Python 3.10 or above
 - JavaScript
