@@ -60,3 +60,19 @@ Timezone.populate_timezones()
 
 ```
 
+## Setup Frontend
+### Navigate to Frontend Directory
+Execute the command below:
+```
+cd frontend
+```
+### Install Dependencies
+Execute the command below:
+```
+npm install
+```
+### Run the Server
+Execute the command below:
+```
+npm run serve
+```
